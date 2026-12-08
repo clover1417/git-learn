@@ -8,6 +8,8 @@ input:checked ~ img {
     visibility: hidden;
 }
 
-p {
+#special {
     user-select: none;
+    color: red;
+    
 }

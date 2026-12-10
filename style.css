@@ -7,9 +7,3 @@ input:checked ~ img {
     transform: scale(0);
     visibility: hidden;
 }
-
-#special {
-    user-select: none;
-    color: red;
-    
-}

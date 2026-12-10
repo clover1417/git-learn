@@ -1,9 +1,18 @@
+body {
+  background-color: darkslategray;
+}
 img {
-    transition: 1s ease;
+  transition: 1s ease;
 }
 
 input:checked ~ img {
-    opacity: 0;
-    transform: scale(0);
-    visibility: hidden;
+  opacity: 0;
+  transform: scale(0);
+  visibility: hidden;
+}
+
+.marked {
+  color: red;
+  font-size: 20px;
+  text-align: center;
 }

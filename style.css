@@ -1,18 +1,11 @@
-body {
-  background-color: darkslategray;
-}
-img {
-  transition: 1s ease;
+.blue {
+  color: blue;
 }
 
-input:checked ~ img {
-  opacity: 0;
-  transform: scale(0);
-  visibility: hidden;
-}
-
-.marked {
+.red {
   color: red;
-  font-size: 20px;
-  text-align: center;
+}
+
+.yellow {
+  color: yellow;
 }
